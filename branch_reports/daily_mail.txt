@@ -1,49 +1,51 @@
-Subject: Counsellor update - all branches - 17 Dec 2026
+Subject: Counsellor update - all branches - 18 Dec 2026
 
-Not improved: 33 | No recording in 3 days: 20 | Below 25% conversion (Nov'26): 10
+Not improved: 36 | No recording in 3 days: 19 | Below 25% conversion (Nov'26): 10
 
 1) NOT IMPROVED (longest first)
    Ayushi Nigam (Kanpur) - 6+ months - Asking about the student before pitching
-   Manisha Chauhan (Varanasi) - 6+ months - Fixing a day and time before the call ends
-   Kajal Kumari (Patna) - 5.5 months - Asking about the student before pitching
-   Avantika Tripathi (Gorakhpur) - 4.8 months - Asking about the student before pitching
-   Sonali Sahoo (Berhampur) - 4.6 months - Fixing a day and time before the call ends
+   Avantika Tripathi (Gorakhpur) - 4.8+ months - Asking about the student before pitching
+   Kajal Gupta (Kanpur) - 4.6 months - Keeping the student talking instead of listing features
    Ranga Anusha (Vizag) - 4.6 months - Asking about the student before pitching
+   Sonali Sahoo (Berhampur) - 4.4 months - Fixing a day and time before the call ends
    Amanna Prachi (Patna) - 4.4+ months - Asking about the student before pitching
    Swarna Singh (Patna - Rajendra Nagar) - 4.4 months - Fixing a day and time before the call ends
    Anukriti Kaithwas (Prayagraj) - 4.4+ months - Recommending one batch
    Shaily Gupta (Raipur) - 4.4+ months - Fixing a day and time before the call ends
    Vaibhavi Shukla (Jabalpur) - 4.1+ months - Recommending one batch
-   Srishti Gupta (Jammu) - 3.7 months - Recommending one batch
-   Kajal Gupta (Kanpur) - 3.5+ months - Recommending one batch
-   Jyoti Kumari (Patna) - 3.5 months - Asking about the student before pitching
+   Laboni Das (Guwahati) - 3.5 months - Fixing a day and time before the call ends
    Rupali Samal (Bhuvneshwar) - 3.2+ months - Fixing a day and time before the call ends
-   Ishika Singh (Agra) - 3+ months - Fixing a day and time before the call ends
-   Kratika Mourya (Indore) - 3+ months - Fixing a day and time before the call ends
+   Srishti Gupta (Jammu) - 3.2 months - Recommending one batch
+   Ishika Singh (Agra) - 3+ months - Asking about the student before pitching
+   Kratika Mourya (Indore) - 3+ months - Recommending one batch
    Vasundhara (Prayagraj) - 3 months - Recommending one batch
    Rizu (Agra) - 2.8 months - Fixing a day and time before the call ends
+   Shweta Gupta (Alambagh) - 2.8 months - Recommending one batch
+   Preeti Barkhane (Bhopal) - 2.8 months - Recommending one batch
    Amita Pal (Bhuvneshwar) - 2.8 months - Asking about the student before pitching
    Manju Kumari (Delhi) - 2.8 months - Fixing a day and time before the call ends
-   Reetika Sharma (Delhi) - 2.8+ months - Fixing a day and time before the call ends
-   Aastha Kumari (Gorakhpur) - 2.8 months - Recommending one batch
+   Aastha Kumari (Gorakhpur) - 2.8+ months - Recommending one batch
    Aakanksha Mishra (Indore) - 2.8 months - Recommending one batch
+   Diksha Bawniya (Indore) - 2.8 months - Asking about the student before pitching
    Pinki Singh (Jaipur) - 2.8 months - Recommending one batch
+   Ruchi Kumari (Muzaffarpur) - 2.8+ months - Asking about the student before pitching
    Palak Rambhad (Nagpur) - 2.8+ months - Recommending one batch
+   Jyoti Kumari (Patna) - 2.8+ months - Asking about the student before pitching
+   Nidhi Kumari (Patna) - 2.8 months - Asking about the student before pitching
    Ridhi Kumari (Patna - Rajendra Nagar) - 2.8+ months - Recommending one batch
    Shivani Priya (Patna - Rajendra Nagar) - 2.8 months - Fixing a day and time before the call ends
-   Pallavi Singh (Prayagraj) - 2.8+ months - Recommending one batch
-   Poonam Sarkar (Raipur) - 2.8+ months - Asking about the student before pitching
-   Layba Jamal (Varanasi) - 2.8+ months - Recommending one batch
-   Veena Rai (Varanasi) - 2.8 months - Fixing a day and time before the call ends
+   Pallavi Singh (Prayagraj) - 2.8 months - Asking about the student before pitching
+   Poonam Sarkar (Raipur) - 2.8 months - Asking about the student before pitching
+   Layba Jamal (Varanasi) - 2.8 months - Recommending one batch
+   Veena Rai (Varanasi) - 2.8+ months - Fixing a day and time before the call ends
    Duddu Laxmi (Vizag) - 2.8 months - Asking about the student before pitching
 
 2) NO RECORDING IN LAST 3 DAYS (by branch)
-   Agra - Rizu - last on 16 Nov
+   Agra - Ishika Singh - last on 14 Dec
    Alambagh - Pooja Bajpai - last on 24 Sep
-   Bhopal - Trapti Rathore - last on 26 Oct
+   Berhampur - Sonali Sahoo - last on 14 Dec
    Dehradun - Kavita - last on 21 Aug
    Dehradun - Vandna Rana - last on 24 Oct
-   Delhi - Reetika Sharma - last on 11 Dec
    Indore - Kratika Mourya - last on 15 Oct
    Jaipur - Karishma Jangid - last on 04 Sep
    Jaipur - Khushbu Kumawat - last on 23 Sep
@@ -52,49 +54,49 @@ Not improved: 33 | No recording in 3 days: 20 | Below 25% conversion (Nov'26): 1
    Lucknow - Sakshi Mishra - last on 06 May
    Lucknow - Shambhavi Misha - no recording found
    Muzaffarpur - Ruchi Kumari - last on 04 Nov
-   Patna - Nidhi Kumari - last on 24 Oct
    Patna - Rajendra Nagar - Swarna Singh - last on 12 Dec
+   Prayagraj - Anukriti Kaithwas - last on 15 Dec
    Prayagraj - Mahima Dwivedi - last on 06 Jun
    Prayagraj - Vandna Upadhyay - no recording found
-   Varanasi - Layba Jamal - last on 12 Dec
    Varanasi - Manisha Chauhan - last on 26 Sep
+   Varanasi - Veena Rai - last on 15 Dec
 
 3) ACTUAL CONVERSION BELOW 25% (Nov'26)
    Piyali Biswas (Kolkata) - 12.7%
    Anjali Trivedi (Kanpur) - 13%
    Rizu (Agra) - 13.7% - Parakh had also flagged
    Kajal Sharma (Alambagh) - 15.9%
-   Shweta Gupta (Alambagh) - 17%
-   Ruchi Kumari (Muzaffarpur) - 18.2%
+   Shweta Gupta (Alambagh) - 17% - Parakh had also flagged
+   Ruchi Kumari (Muzaffarpur) - 18.2% - Parakh had also flagged
    Shalini Sandilya (Muzaffarpur) - 18.9%
    Avantika Tripathi (Gorakhpur) - 21.9% - Parakh had also flagged
    Renu Maurya (Bareilly) - 22.4%
    Mahima Dwivedi (Prayagraj) - 24.7%
 
-4) RECORDINGS UPLOADED ON TUE 15 DEC (44 of 68 uploaded)
-   Agra - 1/3 - not: Ishika Singh, Rizu
+4) RECORDINGS UPLOADED ON THU 17 DEC (41 of 68 uploaded)
+   Agra - 2/3 - not: Ishika Singh
    Alambagh - 2/3 - not: Pooja Bajpai
    Bareilly - 1/1
    Berhampur - 1/2 - not: Sonali Sahoo
-   Bhopal - 2/3 - not: Trapti Rathore
+   Bhopal - 2/3 - not: Madhu Pushpakar
    Bhuvneshwar - 2/2
    Dehradun - 0/2 - not: Kavita, Vandna Rana
-   Delhi - 2/3 - not: Reetika Sharma
+   Delhi - 2/3 - not: Shweta Pandey
    Gorakhpur - 3/3
    Guwahati - 1/1
-   Indore - 1/3 - not: Aakanksha Mishra, Kratika Mourya
+   Indore - 2/3 - not: Kratika Mourya
    Jabalpur - 2/2
    Jaipur - 1/3 - not: Karishma Jangid, Khushbu Kumawat
-   Jammu - 1/2 - not: Kanika Sharma
+   Jammu - 2/2
    Kanpur - 3/3
-   Kolkata - 2/3 - not: Piyali Biswas
+   Kolkata - 0/3 - not: Anisha Ghosh, Lina Mondal, Piyali Biswas
    Lucknow - 1/4 - not: Mamta Patel, Sakshi Mishra, Shambhavi Misha
    Muzaffarpur - 1/2 - not: Ruchi Kumari
    Nagpur - 2/2
-   Patna - 3/4 - not: Nidhi Kumari
+   Patna - 3/4 - not: Jyoti Kumari
    Patna - Rajendra Nagar - 2/3 - not: Swarna Singh
-   Prayagraj - 4/5 - not: Vandna Upadhyay
-   Raipur - 2/2
+   Prayagraj - 2/5 - not: Anukriti Kaithwas, Mahima Dwivedi, Vandna Upadhyay
+   Raipur - 1/2 - not: Poonam Sarkar
    Ranchi - 2/2
-   Varanasi - 1/3 - not: Layba Jamal, Manisha Chauhan
-   Vizag - 1/2 - not: Ranga Anusha
+   Varanasi - 0/3 - not: Layba Jamal, Manisha Chauhan, Veena Rai
+   Vizag - 1/2 - not: Duddu Laxmi
