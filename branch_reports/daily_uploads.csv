@@ -1,74 +1,278 @@
 ﻿Date,Branch,Counsellor,Uploaded (Yes/No),Recordings
+2026-12-21,Agra,Ishika Singh,No,0
+2026-12-21,Agra,Rizu,No,0
+2026-12-21,Agra,Seeta Yadav,No,0
+2026-12-21,Alambagh,Kajal Sharma,No,0
+2026-12-21,Alambagh,Pooja Bajpai,No,0
+2026-12-21,Alambagh,Shweta Gupta,No,0
+2026-12-21,Bareilly,Renu Maurya,Yes,2
+2026-12-21,Berhampur,Shapnarani Bishoyi,No,0
+2026-12-21,Berhampur,Sonali Sahoo,No,0
+2026-12-21,Bhopal,Madhu Pushpakar,No,0
+2026-12-21,Bhopal,Preeti Barkhane,No,0
+2026-12-21,Bhopal,Trapti Rathore,No,0
+2026-12-21,Bhuvneshwar,Amita Pal,No,0
+2026-12-21,Bhuvneshwar,Rupali Samal,No,0
+2026-12-21,Dehradun,Kavita,No,0
+2026-12-21,Dehradun,Vandna Rana,No,0
+2026-12-21,Delhi,Manju Kumari,No,0
+2026-12-21,Delhi,Reetika Sharma,No,0
+2026-12-21,Delhi,Shweta Pandey,No,0
+2026-12-21,Gorakhpur,Aastha Kumari,No,0
+2026-12-21,Gorakhpur,Alisha Parveen,No,0
+2026-12-21,Gorakhpur,Avantika Tripathi,No,0
+2026-12-21,Guwahati,Laboni Das,No,0
+2026-12-21,Indore,Aakanksha Mishra,No,0
+2026-12-21,Indore,Diksha Bawniya,No,0
+2026-12-21,Indore,Kratika Mourya,No,0
+2026-12-21,Jabalpur,Pratima Devi,Yes,2
+2026-12-21,Jabalpur,Vaibhavi Shukla,No,0
+2026-12-21,Jaipur,Karishma Jangid,No,0
+2026-12-21,Jaipur,Khushbu Kumawat,No,0
+2026-12-21,Jaipur,Pinki Singh,No,0
+2026-12-21,Jammu,Kanika Sharma,No,0
+2026-12-21,Jammu,Srishti Gupta,No,0
+2026-12-21,Kanpur,Anjali Trivedi,No,0
+2026-12-21,Kanpur,Ayushi Nigam,No,0
+2026-12-21,Kanpur,Kajal Gupta,No,0
+2026-12-21,Kolkata,Anisha Ghosh,No,0
+2026-12-21,Kolkata,Lina Mondal,No,0
+2026-12-21,Kolkata,Piyali Biswas,No,0
+2026-12-21,Lucknow,Kriti Gupta,No,0
+2026-12-21,Lucknow,Mamta Patel,No,0
+2026-12-21,Lucknow,Sakshi Mishra,No,0
+2026-12-21,Lucknow,Shambhavi Misha,No,0
+2026-12-21,Muzaffarpur,Ruchi Kumari,No,0
+2026-12-21,Muzaffarpur,Shalini Sandilya,No,0
+2026-12-21,Nagpur,Palak Rambhad,No,0
+2026-12-21,Nagpur,Prinal Gajbhiye,No,0
+2026-12-21,Patna,Amanna Prachi,No,0
+2026-12-21,Patna,Jyoti Kumari,No,0
+2026-12-21,Patna,Kajal Kumari,No,0
+2026-12-21,Patna,Nidhi Kumari,No,0
+2026-12-21,Patna - Rajendra Nagar,Ridhi Kumari,No,0
+2026-12-21,Patna - Rajendra Nagar,Shivani Priya,No,0
+2026-12-21,Patna - Rajendra Nagar,Swarna Singh,No,0
+2026-12-21,Prayagraj,Anukriti Kaithwas,Yes,1
+2026-12-21,Prayagraj,Mahima Dwivedi,No,0
+2026-12-21,Prayagraj,Pallavi Singh,No,0
+2026-12-21,Prayagraj,Vandna Upadhyay,No,0
+2026-12-21,Prayagraj,Vasundhara,Yes,1
+2026-12-21,Raipur,Poonam Sarkar,No,0
+2026-12-21,Raipur,Shaily Gupta,No,0
+2026-12-21,Ranchi,Akriti Arun Singh,No,0
+2026-12-21,Ranchi,Juhi Kumari,No,0
+2026-12-21,Varanasi,Layba Jamal,No,0
+2026-12-21,Varanasi,Manisha Chauhan,No,0
+2026-12-21,Varanasi,Veena Rai,No,0
+2026-12-21,Vizag,Duddu Laxmi,Yes,1
+2026-12-21,Vizag,Ranga Anusha,Yes,2
+2026-12-20,Agra,Ishika Singh,No,0
+2026-12-20,Agra,Rizu,Yes,1
+2026-12-20,Agra,Seeta Yadav,No,0
+2026-12-20,Alambagh,Kajal Sharma,Yes,1
+2026-12-20,Alambagh,Pooja Bajpai,No,0
+2026-12-20,Alambagh,Shweta Gupta,No,0
+2026-12-20,Bareilly,Renu Maurya,No,0
+2026-12-20,Berhampur,Shapnarani Bishoyi,No,0
+2026-12-20,Berhampur,Sonali Sahoo,No,0
+2026-12-20,Bhopal,Madhu Pushpakar,No,0
+2026-12-20,Bhopal,Preeti Barkhane,No,0
+2026-12-20,Bhopal,Trapti Rathore,No,0
+2026-12-20,Bhuvneshwar,Amita Pal,No,0
+2026-12-20,Bhuvneshwar,Rupali Samal,No,0
+2026-12-20,Dehradun,Kavita,No,0
+2026-12-20,Dehradun,Vandna Rana,No,0
+2026-12-20,Delhi,Manju Kumari,No,0
+2026-12-20,Delhi,Reetika Sharma,No,0
+2026-12-20,Delhi,Shweta Pandey,No,0
+2026-12-20,Gorakhpur,Aastha Kumari,No,0
+2026-12-20,Gorakhpur,Alisha Parveen,No,0
+2026-12-20,Gorakhpur,Avantika Tripathi,No,0
+2026-12-20,Guwahati,Laboni Das,No,0
+2026-12-20,Indore,Aakanksha Mishra,No,0
+2026-12-20,Indore,Diksha Bawniya,No,0
+2026-12-20,Indore,Kratika Mourya,No,0
+2026-12-20,Jabalpur,Pratima Devi,No,0
+2026-12-20,Jabalpur,Vaibhavi Shukla,No,0
+2026-12-20,Jaipur,Karishma Jangid,No,0
+2026-12-20,Jaipur,Khushbu Kumawat,No,0
+2026-12-20,Jaipur,Pinki Singh,Yes,2
+2026-12-20,Jammu,Kanika Sharma,No,0
+2026-12-20,Jammu,Srishti Gupta,No,0
+2026-12-20,Kanpur,Anjali Trivedi,Yes,3
+2026-12-20,Kanpur,Ayushi Nigam,No,0
+2026-12-20,Kanpur,Kajal Gupta,No,0
+2026-12-20,Kolkata,Anisha Ghosh,No,0
+2026-12-20,Kolkata,Lina Mondal,No,0
+2026-12-20,Kolkata,Piyali Biswas,No,0
+2026-12-20,Lucknow,Kriti Gupta,No,0
+2026-12-20,Lucknow,Mamta Patel,No,0
+2026-12-20,Lucknow,Sakshi Mishra,No,0
+2026-12-20,Lucknow,Shambhavi Misha,No,0
+2026-12-20,Muzaffarpur,Ruchi Kumari,No,0
+2026-12-20,Muzaffarpur,Shalini Sandilya,No,0
+2026-12-20,Nagpur,Palak Rambhad,No,0
+2026-12-20,Nagpur,Prinal Gajbhiye,No,0
+2026-12-20,Patna,Amanna Prachi,No,0
+2026-12-20,Patna,Jyoti Kumari,No,0
+2026-12-20,Patna,Kajal Kumari,No,0
+2026-12-20,Patna,Nidhi Kumari,No,0
+2026-12-20,Patna - Rajendra Nagar,Ridhi Kumari,No,0
+2026-12-20,Patna - Rajendra Nagar,Shivani Priya,Yes,1
+2026-12-20,Patna - Rajendra Nagar,Swarna Singh,No,0
+2026-12-20,Prayagraj,Anukriti Kaithwas,No,0
+2026-12-20,Prayagraj,Mahima Dwivedi,No,0
+2026-12-20,Prayagraj,Pallavi Singh,No,0
+2026-12-20,Prayagraj,Vandna Upadhyay,No,0
+2026-12-20,Prayagraj,Vasundhara,No,0
+2026-12-20,Raipur,Poonam Sarkar,No,0
+2026-12-20,Raipur,Shaily Gupta,No,0
+2026-12-20,Ranchi,Akriti Arun Singh,No,0
+2026-12-20,Ranchi,Juhi Kumari,No,0
+2026-12-20,Varanasi,Layba Jamal,No,0
+2026-12-20,Varanasi,Manisha Chauhan,No,0
+2026-12-20,Varanasi,Veena Rai,No,0
+2026-12-20,Vizag,Duddu Laxmi,No,0
+2026-12-20,Vizag,Ranga Anusha,Yes,1
+2026-12-19,Agra,Ishika Singh,No,0
+2026-12-19,Agra,Rizu,Yes,3
+2026-12-19,Agra,Seeta Yadav,Yes,4
+2026-12-19,Alambagh,Kajal Sharma,Yes,2
+2026-12-19,Alambagh,Pooja Bajpai,No,0
+2026-12-19,Alambagh,Shweta Gupta,Yes,1
+2026-12-19,Bareilly,Renu Maurya,No,0
+2026-12-19,Berhampur,Shapnarani Bishoyi,Yes,2
+2026-12-19,Berhampur,Sonali Sahoo,Yes,1
+2026-12-19,Bhopal,Madhu Pushpakar,Yes,2
+2026-12-19,Bhopal,Preeti Barkhane,No,0
+2026-12-19,Bhopal,Trapti Rathore,No,0
+2026-12-19,Bhuvneshwar,Amita Pal,Yes,1
+2026-12-19,Bhuvneshwar,Rupali Samal,Yes,1
+2026-12-19,Dehradun,Kavita,No,0
+2026-12-19,Dehradun,Vandna Rana,No,0
+2026-12-19,Delhi,Manju Kumari,Yes,2
+2026-12-19,Delhi,Reetika Sharma,No,0
+2026-12-19,Delhi,Shweta Pandey,No,0
+2026-12-19,Gorakhpur,Aastha Kumari,No,0
+2026-12-19,Gorakhpur,Alisha Parveen,Yes,1
+2026-12-19,Gorakhpur,Avantika Tripathi,Yes,2
+2026-12-19,Guwahati,Laboni Das,No,0
+2026-12-19,Indore,Aakanksha Mishra,No,0
+2026-12-19,Indore,Diksha Bawniya,No,0
+2026-12-19,Indore,Kratika Mourya,No,0
+2026-12-19,Jabalpur,Pratima Devi,No,0
+2026-12-19,Jabalpur,Vaibhavi Shukla,No,0
+2026-12-19,Jaipur,Karishma Jangid,No,0
+2026-12-19,Jaipur,Khushbu Kumawat,No,0
+2026-12-19,Jaipur,Pinki Singh,Yes,2
+2026-12-19,Jammu,Kanika Sharma,No,0
+2026-12-19,Jammu,Srishti Gupta,No,0
+2026-12-19,Kanpur,Anjali Trivedi,Yes,3
+2026-12-19,Kanpur,Ayushi Nigam,No,0
+2026-12-19,Kanpur,Kajal Gupta,Yes,5
+2026-12-19,Kolkata,Anisha Ghosh,No,0
+2026-12-19,Kolkata,Lina Mondal,No,0
+2026-12-19,Kolkata,Piyali Biswas,No,0
+2026-12-19,Lucknow,Kriti Gupta,Yes,3
+2026-12-19,Lucknow,Mamta Patel,No,0
+2026-12-19,Lucknow,Sakshi Mishra,No,0
+2026-12-19,Lucknow,Shambhavi Misha,No,0
+2026-12-19,Muzaffarpur,Ruchi Kumari,No,0
+2026-12-19,Muzaffarpur,Shalini Sandilya,No,0
+2026-12-19,Nagpur,Palak Rambhad,Yes,1
+2026-12-19,Nagpur,Prinal Gajbhiye,Yes,1
+2026-12-19,Patna,Amanna Prachi,No,0
+2026-12-19,Patna,Jyoti Kumari,Yes,3
+2026-12-19,Patna,Kajal Kumari,Yes,2
+2026-12-19,Patna,Nidhi Kumari,No,0
+2026-12-19,Patna - Rajendra Nagar,Ridhi Kumari,Yes,1
+2026-12-19,Patna - Rajendra Nagar,Shivani Priya,No,0
+2026-12-19,Patna - Rajendra Nagar,Swarna Singh,No,0
+2026-12-19,Prayagraj,Anukriti Kaithwas,Yes,1
+2026-12-19,Prayagraj,Mahima Dwivedi,No,0
+2026-12-19,Prayagraj,Pallavi Singh,Yes,1
+2026-12-19,Prayagraj,Vandna Upadhyay,No,0
+2026-12-19,Prayagraj,Vasundhara,Yes,1
+2026-12-19,Raipur,Poonam Sarkar,No,0
+2026-12-19,Raipur,Shaily Gupta,No,0
+2026-12-19,Ranchi,Akriti Arun Singh,No,0
+2026-12-19,Ranchi,Juhi Kumari,Yes,2
+2026-12-19,Varanasi,Layba Jamal,No,0
+2026-12-19,Varanasi,Manisha Chauhan,No,0
+2026-12-19,Varanasi,Veena Rai,No,0
+2026-12-19,Vizag,Duddu Laxmi,No,0
+2026-12-19,Vizag,Ranga Anusha,Yes,2
 2026-12-18,Agra,Ishika Singh,No,0
-2026-12-18,Agra,Rizu,No,0
+2026-12-18,Agra,Rizu,Yes,3
 2026-12-18,Agra,Seeta Yadav,Yes,3
-2026-12-18,Alambagh,Kajal Sharma,No,0
+2026-12-18,Alambagh,Kajal Sharma,Yes,2
 2026-12-18,Alambagh,Pooja Bajpai,No,0
 2026-12-18,Alambagh,Shweta Gupta,Yes,1
-2026-12-18,Bareilly,Renu Maurya,Yes,2
-2026-12-18,Berhampur,Shapnarani Bishoyi,Yes,1
-2026-12-18,Berhampur,Sonali Sahoo,No,0
-2026-12-18,Bhopal,Madhu Pushpakar,No,0
-2026-12-18,Bhopal,Preeti Barkhane,No,0
-2026-12-18,Bhopal,Trapti Rathore,No,0
-2026-12-18,Bhuvneshwar,Amita Pal,No,0
-2026-12-18,Bhuvneshwar,Rupali Samal,Yes,1
+2026-12-18,Bareilly,Renu Maurya,Yes,3
+2026-12-18,Berhampur,Shapnarani Bishoyi,Yes,2
+2026-12-18,Berhampur,Sonali Sahoo,Yes,2
+2026-12-18,Bhopal,Madhu Pushpakar,Yes,1
+2026-12-18,Bhopal,Preeti Barkhane,Yes,1
+2026-12-18,Bhopal,Trapti Rathore,Yes,1
+2026-12-18,Bhuvneshwar,Amita Pal,Yes,1
+2026-12-18,Bhuvneshwar,Rupali Samal,Yes,2
 2026-12-18,Dehradun,Kavita,No,0
 2026-12-18,Dehradun,Vandna Rana,No,0
 2026-12-18,Delhi,Manju Kumari,No,0
-2026-12-18,Delhi,Reetika Sharma,No,0
-2026-12-18,Delhi,Shweta Pandey,Yes,2
+2026-12-18,Delhi,Reetika Sharma,Yes,1
+2026-12-18,Delhi,Shweta Pandey,Yes,3
 2026-12-18,Gorakhpur,Aastha Kumari,No,0
-2026-12-18,Gorakhpur,Alisha Parveen,No,0
-2026-12-18,Gorakhpur,Avantika Tripathi,No,0
+2026-12-18,Gorakhpur,Alisha Parveen,Yes,1
+2026-12-18,Gorakhpur,Avantika Tripathi,Yes,1
 2026-12-18,Guwahati,Laboni Das,Yes,2
-2026-12-18,Indore,Aakanksha Mishra,No,0
+2026-12-18,Indore,Aakanksha Mishra,Yes,1
 2026-12-18,Indore,Diksha Bawniya,No,0
 2026-12-18,Indore,Kratika Mourya,No,0
-2026-12-18,Jabalpur,Pratima Devi,No,0
+2026-12-18,Jabalpur,Pratima Devi,Yes,3
 2026-12-18,Jabalpur,Vaibhavi Shukla,No,0
 2026-12-18,Jaipur,Karishma Jangid,No,0
 2026-12-18,Jaipur,Khushbu Kumawat,No,0
-2026-12-18,Jaipur,Pinki Singh,No,0
+2026-12-18,Jaipur,Pinki Singh,Yes,1
 2026-12-18,Jammu,Kanika Sharma,No,0
 2026-12-18,Jammu,Srishti Gupta,Yes,3
-2026-12-18,Kanpur,Anjali Trivedi,No,0
+2026-12-18,Kanpur,Anjali Trivedi,Yes,4
 2026-12-18,Kanpur,Ayushi Nigam,Yes,3
-2026-12-18,Kanpur,Kajal Gupta,No,0
+2026-12-18,Kanpur,Kajal Gupta,Yes,6
 2026-12-18,Kolkata,Anisha Ghosh,No,0
-2026-12-18,Kolkata,Lina Mondal,No,0
+2026-12-18,Kolkata,Lina Mondal,Yes,3
 2026-12-18,Kolkata,Piyali Biswas,No,0
-2026-12-18,Lucknow,Kriti Gupta,No,0
+2026-12-18,Lucknow,Kriti Gupta,Yes,3
 2026-12-18,Lucknow,Mamta Patel,No,0
 2026-12-18,Lucknow,Sakshi Mishra,No,0
 2026-12-18,Lucknow,Shambhavi Misha,No,0
 2026-12-18,Muzaffarpur,Ruchi Kumari,No,0
 2026-12-18,Muzaffarpur,Shalini Sandilya,No,0
-2026-12-18,Nagpur,Palak Rambhad,No,0
-2026-12-18,Nagpur,Prinal Gajbhiye,No,0
+2026-12-18,Nagpur,Palak Rambhad,Yes,2
+2026-12-18,Nagpur,Prinal Gajbhiye,Yes,2
 2026-12-18,Patna,Amanna Prachi,No,0
-2026-12-18,Patna,Jyoti Kumari,No,0
-2026-12-18,Patna,Kajal Kumari,No,0
+2026-12-18,Patna,Jyoti Kumari,Yes,3
+2026-12-18,Patna,Kajal Kumari,Yes,4
 2026-12-18,Patna,Nidhi Kumari,No,0
-2026-12-18,Patna - Rajendra Nagar,Ridhi Kumari,No,0
-2026-12-18,Patna - Rajendra Nagar,Shivani Priya,No,0
+2026-12-18,Patna - Rajendra Nagar,Ridhi Kumari,Yes,1
+2026-12-18,Patna - Rajendra Nagar,Shivani Priya,Yes,1
 2026-12-18,Patna - Rajendra Nagar,Swarna Singh,No,0
-2026-12-18,Prayagraj,Anukriti Kaithwas,No,0
-2026-12-18,Prayagraj,Mahima Dwivedi,No,0
-2026-12-18,Prayagraj,Pallavi Singh,No,0
+2026-12-18,Prayagraj,Anukriti Kaithwas,Yes,2
+2026-12-18,Prayagraj,Mahima Dwivedi,Yes,1
+2026-12-18,Prayagraj,Pallavi Singh,Yes,1
 2026-12-18,Prayagraj,Vandna Upadhyay,No,0
-2026-12-18,Prayagraj,Vasundhara,No,0
+2026-12-18,Prayagraj,Vasundhara,Yes,1
 2026-12-18,Raipur,Poonam Sarkar,No,0
 2026-12-18,Raipur,Shaily Gupta,No,0
-2026-12-18,Ranchi,Akriti Arun Singh,No,0
-2026-12-18,Ranchi,Juhi Kumari,No,0
+2026-12-18,Ranchi,Akriti Arun Singh,Yes,1
+2026-12-18,Ranchi,Juhi Kumari,Yes,2
 2026-12-18,Varanasi,Layba Jamal,Yes,2
 2026-12-18,Varanasi,Manisha Chauhan,No,0
 2026-12-18,Varanasi,Veena Rai,No,0
 2026-12-18,Vizag,Duddu Laxmi,No,0
 2026-12-18,Vizag,Ranga Anusha,Yes,2
 2026-12-17,Agra,Ishika Singh,No,0
-2026-12-17,Agra,Rizu,Yes,1
+2026-12-17,Agra,Rizu,No,0
 2026-12-17,Agra,Seeta Yadav,Yes,2
 2026-12-17,Alambagh,Kajal Sharma,Yes,2
 2026-12-17,Alambagh,Pooja Bajpai,No,0
@@ -747,207 +951,3 @@
 2026-12-08,Varanasi,Veena Rai,No,0
 2026-12-08,Vizag,Duddu Laxmi,No,0
 2026-12-08,Vizag,Ranga Anusha,No,0
-2026-12-07,Agra,Ishika Singh,No,0
-2026-12-07,Agra,Rizu,No,0
-2026-12-07,Agra,Seeta Yadav,No,0
-2026-12-07,Alambagh,Kajal Sharma,No,0
-2026-12-07,Alambagh,Pooja Bajpai,No,0
-2026-12-07,Alambagh,Shweta Gupta,No,0
-2026-12-07,Bareilly,Renu Maurya,No,0
-2026-12-07,Berhampur,Shapnarani Bishoyi,No,0
-2026-12-07,Berhampur,Sonali Sahoo,No,0
-2026-12-07,Bhopal,Madhu Pushpakar,No,0
-2026-12-07,Bhopal,Preeti Barkhane,No,0
-2026-12-07,Bhopal,Trapti Rathore,No,0
-2026-12-07,Bhuvneshwar,Amita Pal,No,0
-2026-12-07,Bhuvneshwar,Rupali Samal,No,0
-2026-12-07,Dehradun,Kavita,No,0
-2026-12-07,Dehradun,Vandna Rana,No,0
-2026-12-07,Delhi,Manju Kumari,No,0
-2026-12-07,Delhi,Reetika Sharma,No,0
-2026-12-07,Delhi,Shweta Pandey,No,0
-2026-12-07,Gorakhpur,Aastha Kumari,No,0
-2026-12-07,Gorakhpur,Alisha Parveen,No,0
-2026-12-07,Gorakhpur,Avantika Tripathi,No,0
-2026-12-07,Guwahati,Laboni Das,No,0
-2026-12-07,Indore,Aakanksha Mishra,No,0
-2026-12-07,Indore,Diksha Bawniya,No,0
-2026-12-07,Indore,Kratika Mourya,No,0
-2026-12-07,Jabalpur,Pratima Devi,No,0
-2026-12-07,Jabalpur,Vaibhavi Shukla,No,0
-2026-12-07,Jaipur,Karishma Jangid,No,0
-2026-12-07,Jaipur,Khushbu Kumawat,No,0
-2026-12-07,Jaipur,Pinki Singh,No,0
-2026-12-07,Jammu,Kanika Sharma,No,0
-2026-12-07,Jammu,Srishti Gupta,No,0
-2026-12-07,Kanpur,Anjali Trivedi,No,0
-2026-12-07,Kanpur,Ayushi Nigam,No,0
-2026-12-07,Kanpur,Kajal Gupta,No,0
-2026-12-07,Kolkata,Anisha Ghosh,No,0
-2026-12-07,Kolkata,Lina Mondal,No,0
-2026-12-07,Kolkata,Piyali Biswas,No,0
-2026-12-07,Lucknow,Kriti Gupta,No,0
-2026-12-07,Lucknow,Mamta Patel,No,0
-2026-12-07,Lucknow,Sakshi Mishra,No,0
-2026-12-07,Lucknow,Shambhavi Misha,No,0
-2026-12-07,Muzaffarpur,Ruchi Kumari,No,0
-2026-12-07,Muzaffarpur,Shalini Sandilya,No,0
-2026-12-07,Nagpur,Palak Rambhad,No,0
-2026-12-07,Nagpur,Prinal Gajbhiye,No,0
-2026-12-07,Patna,Amanna Prachi,No,0
-2026-12-07,Patna,Jyoti Kumari,No,0
-2026-12-07,Patna,Kajal Kumari,No,0
-2026-12-07,Patna,Nidhi Kumari,No,0
-2026-12-07,Patna - Rajendra Nagar,Ridhi Kumari,No,0
-2026-12-07,Patna - Rajendra Nagar,Shivani Priya,No,0
-2026-12-07,Patna - Rajendra Nagar,Swarna Singh,No,0
-2026-12-07,Prayagraj,Anukriti Kaithwas,No,0
-2026-12-07,Prayagraj,Mahima Dwivedi,No,0
-2026-12-07,Prayagraj,Pallavi Singh,No,0
-2026-12-07,Prayagraj,Vandna Upadhyay,No,0
-2026-12-07,Prayagraj,Vasundhara,No,0
-2026-12-07,Raipur,Poonam Sarkar,No,0
-2026-12-07,Raipur,Shaily Gupta,No,0
-2026-12-07,Ranchi,Akriti Arun Singh,No,0
-2026-12-07,Ranchi,Juhi Kumari,No,0
-2026-12-07,Varanasi,Layba Jamal,No,0
-2026-12-07,Varanasi,Manisha Chauhan,No,0
-2026-12-07,Varanasi,Veena Rai,No,0
-2026-12-07,Vizag,Duddu Laxmi,No,0
-2026-12-07,Vizag,Ranga Anusha,No,0
-2026-12-06,Agra,Ishika Singh,No,0
-2026-12-06,Agra,Rizu,No,0
-2026-12-06,Agra,Seeta Yadav,No,0
-2026-12-06,Alambagh,Kajal Sharma,No,0
-2026-12-06,Alambagh,Pooja Bajpai,No,0
-2026-12-06,Alambagh,Shweta Gupta,No,0
-2026-12-06,Bareilly,Renu Maurya,No,0
-2026-12-06,Berhampur,Shapnarani Bishoyi,No,0
-2026-12-06,Berhampur,Sonali Sahoo,No,0
-2026-12-06,Bhopal,Madhu Pushpakar,No,0
-2026-12-06,Bhopal,Preeti Barkhane,No,0
-2026-12-06,Bhopal,Trapti Rathore,No,0
-2026-12-06,Bhuvneshwar,Amita Pal,No,0
-2026-12-06,Bhuvneshwar,Rupali Samal,No,0
-2026-12-06,Dehradun,Kavita,No,0
-2026-12-06,Dehradun,Vandna Rana,No,0
-2026-12-06,Delhi,Manju Kumari,No,0
-2026-12-06,Delhi,Reetika Sharma,No,0
-2026-12-06,Delhi,Shweta Pandey,No,0
-2026-12-06,Gorakhpur,Aastha Kumari,No,0
-2026-12-06,Gorakhpur,Alisha Parveen,No,0
-2026-12-06,Gorakhpur,Avantika Tripathi,No,0
-2026-12-06,Guwahati,Laboni Das,No,0
-2026-12-06,Indore,Aakanksha Mishra,No,0
-2026-12-06,Indore,Diksha Bawniya,No,0
-2026-12-06,Indore,Kratika Mourya,No,0
-2026-12-06,Jabalpur,Pratima Devi,No,0
-2026-12-06,Jabalpur,Vaibhavi Shukla,No,0
-2026-12-06,Jaipur,Karishma Jangid,No,0
-2026-12-06,Jaipur,Khushbu Kumawat,No,0
-2026-12-06,Jaipur,Pinki Singh,No,0
-2026-12-06,Jammu,Kanika Sharma,No,0
-2026-12-06,Jammu,Srishti Gupta,No,0
-2026-12-06,Kanpur,Anjali Trivedi,No,0
-2026-12-06,Kanpur,Ayushi Nigam,No,0
-2026-12-06,Kanpur,Kajal Gupta,No,0
-2026-12-06,Kolkata,Anisha Ghosh,No,0
-2026-12-06,Kolkata,Lina Mondal,No,0
-2026-12-06,Kolkata,Piyali Biswas,No,0
-2026-12-06,Lucknow,Kriti Gupta,No,0
-2026-12-06,Lucknow,Mamta Patel,No,0
-2026-12-06,Lucknow,Sakshi Mishra,No,0
-2026-12-06,Lucknow,Shambhavi Misha,No,0
-2026-12-06,Muzaffarpur,Ruchi Kumari,No,0
-2026-12-06,Muzaffarpur,Shalini Sandilya,No,0
-2026-12-06,Nagpur,Palak Rambhad,No,0
-2026-12-06,Nagpur,Prinal Gajbhiye,No,0
-2026-12-06,Patna,Amanna Prachi,No,0
-2026-12-06,Patna,Jyoti Kumari,No,0
-2026-12-06,Patna,Kajal Kumari,No,0
-2026-12-06,Patna,Nidhi Kumari,No,0
-2026-12-06,Patna - Rajendra Nagar,Ridhi Kumari,No,0
-2026-12-06,Patna - Rajendra Nagar,Shivani Priya,No,0
-2026-12-06,Patna - Rajendra Nagar,Swarna Singh,No,0
-2026-12-06,Prayagraj,Anukriti Kaithwas,No,0
-2026-12-06,Prayagraj,Mahima Dwivedi,No,0
-2026-12-06,Prayagraj,Pallavi Singh,No,0
-2026-12-06,Prayagraj,Vandna Upadhyay,No,0
-2026-12-06,Prayagraj,Vasundhara,No,0
-2026-12-06,Raipur,Poonam Sarkar,No,0
-2026-12-06,Raipur,Shaily Gupta,No,0
-2026-12-06,Ranchi,Akriti Arun Singh,No,0
-2026-12-06,Ranchi,Juhi Kumari,No,0
-2026-12-06,Varanasi,Layba Jamal,No,0
-2026-12-06,Varanasi,Manisha Chauhan,No,0
-2026-12-06,Varanasi,Veena Rai,No,0
-2026-12-06,Vizag,Duddu Laxmi,No,0
-2026-12-06,Vizag,Ranga Anusha,No,0
-2026-12-05,Agra,Ishika Singh,No,0
-2026-12-05,Agra,Rizu,No,0
-2026-12-05,Agra,Seeta Yadav,No,0
-2026-12-05,Alambagh,Kajal Sharma,No,0
-2026-12-05,Alambagh,Pooja Bajpai,No,0
-2026-12-05,Alambagh,Shweta Gupta,No,0
-2026-12-05,Bareilly,Renu Maurya,No,0
-2026-12-05,Berhampur,Shapnarani Bishoyi,No,0
-2026-12-05,Berhampur,Sonali Sahoo,No,0
-2026-12-05,Bhopal,Madhu Pushpakar,No,0
-2026-12-05,Bhopal,Preeti Barkhane,No,0
-2026-12-05,Bhopal,Trapti Rathore,No,0
-2026-12-05,Bhuvneshwar,Amita Pal,No,0
-2026-12-05,Bhuvneshwar,Rupali Samal,No,0
-2026-12-05,Dehradun,Kavita,No,0
-2026-12-05,Dehradun,Vandna Rana,No,0
-2026-12-05,Delhi,Manju Kumari,No,0
-2026-12-05,Delhi,Reetika Sharma,No,0
-2026-12-05,Delhi,Shweta Pandey,No,0
-2026-12-05,Gorakhpur,Aastha Kumari,No,0
-2026-12-05,Gorakhpur,Alisha Parveen,No,0
-2026-12-05,Gorakhpur,Avantika Tripathi,No,0
-2026-12-05,Guwahati,Laboni Das,No,0
-2026-12-05,Indore,Aakanksha Mishra,No,0
-2026-12-05,Indore,Diksha Bawniya,No,0
-2026-12-05,Indore,Kratika Mourya,No,0
-2026-12-05,Jabalpur,Pratima Devi,Yes,2
-2026-12-05,Jabalpur,Vaibhavi Shukla,No,0
-2026-12-05,Jaipur,Karishma Jangid,No,0
-2026-12-05,Jaipur,Khushbu Kumawat,No,0
-2026-12-05,Jaipur,Pinki Singh,No,0
-2026-12-05,Jammu,Kanika Sharma,No,0
-2026-12-05,Jammu,Srishti Gupta,No,0
-2026-12-05,Kanpur,Anjali Trivedi,No,0
-2026-12-05,Kanpur,Ayushi Nigam,No,0
-2026-12-05,Kanpur,Kajal Gupta,No,0
-2026-12-05,Kolkata,Anisha Ghosh,No,0
-2026-12-05,Kolkata,Lina Mondal,No,0
-2026-12-05,Kolkata,Piyali Biswas,No,0
-2026-12-05,Lucknow,Kriti Gupta,No,0
-2026-12-05,Lucknow,Mamta Patel,No,0
-2026-12-05,Lucknow,Sakshi Mishra,No,0
-2026-12-05,Lucknow,Shambhavi Misha,No,0
-2026-12-05,Muzaffarpur,Ruchi Kumari,No,0
-2026-12-05,Muzaffarpur,Shalini Sandilya,No,0
-2026-12-05,Nagpur,Palak Rambhad,No,0
-2026-12-05,Nagpur,Prinal Gajbhiye,No,0
-2026-12-05,Patna,Amanna Prachi,No,0
-2026-12-05,Patna,Jyoti Kumari,No,0
-2026-12-05,Patna,Kajal Kumari,No,0
-2026-12-05,Patna,Nidhi Kumari,No,0
-2026-12-05,Patna - Rajendra Nagar,Ridhi Kumari,No,0
-2026-12-05,Patna - Rajendra Nagar,Shivani Priya,No,0
-2026-12-05,Patna - Rajendra Nagar,Swarna Singh,No,0
-2026-12-05,Prayagraj,Anukriti Kaithwas,No,0
-2026-12-05,Prayagraj,Mahima Dwivedi,No,0
-2026-12-05,Prayagraj,Pallavi Singh,No,0
-2026-12-05,Prayagraj,Vandna Upadhyay,No,0
-2026-12-05,Prayagraj,Vasundhara,No,0
-2026-12-05,Raipur,Poonam Sarkar,No,0
-2026-12-05,Raipur,Shaily Gupta,No,0
-2026-12-05,Ranchi,Akriti Arun Singh,No,0
-2026-12-05,Ranchi,Juhi Kumari,No,0
-2026-12-05,Varanasi,Layba Jamal,No,0
-2026-12-05,Varanasi,Manisha Chauhan,No,0
-2026-12-05,Varanasi,Veena Rai,No,0
-2026-12-05,Vizag,Duddu Laxmi,No,0
-2026-12-05,Vizag,Ranga Anusha,No,0
