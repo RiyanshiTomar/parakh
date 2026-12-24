@@ -1,8 +1,9 @@
-Subject: Agra - counsellor update, 23 Dec 2026
+Subject: Agra - counsellor update, 24 Dec 2026
 
 Hi, quick update for Agra.
 
-1) NOT IMPROVED (1)  - longest first
+1) NOT IMPROVED (2)  - longest first
+   Ishika Singh - 3.2+ months - Fixing a day and time before the call ends
    Rizu - 2.8+ months - Fixing a day and time before the call ends
 
 2) NO RECORDING IN LAST 3 DAYS (2)
